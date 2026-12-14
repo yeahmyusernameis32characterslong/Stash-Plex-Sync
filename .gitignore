@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Plex Sync: local configuration and credentials
+config.json
+settings.json
+plex-sync-bootstrap.json
+*-token.txt
+*-key.txt
+*.age
+*.key
+.env.*
+secrets/
+keys/
+
+# Plex Sync: runtime data and history
+plex-sync-data/
+state.json
+state-*.json
+last-*.json
+backups/
+.sync.lock
+.plex-sync.lock
+
+# Plex Sync: release archives belong in GitHub Releases
+*.zip
