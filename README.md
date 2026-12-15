@@ -1,5 +1,7 @@
 # Plex Sync for Stash
 
+<sub><i>Disclaimer: This is a Codex-led development project.</i></sub>
+
 Plex Sync is a lightweight Stash plugin for transferring metadata and artwork from Stash to a selected Plex library.
 
 The plugin is designed around simplicity, with Stash remaining the authoritative source of metadata. Synchronisation is performed manually from within Stash, without scheduled tasks or background services. Existing media is matched using file paths, and only missing or changed metadata is updated.
@@ -30,7 +32,7 @@ Supporting tools are bundled for Windows and Linux x86-64, with configuration op
 
 ## Download and installation
 
-**Current version: 0.1.8 (Development Release)**
+**Current version: 0.2.0.2 (Development Release)**
 
 ### Install through Stash (Recommended)
 
@@ -44,7 +46,7 @@ Refresh **Available Plugins** and install **Plex Sync**.
 
 ### Manual installation
 
-[Download Plex Sync 0.1.8](https://github.com/yeahmyusernameis32characterslong/Stash-Plex-Sync/releases/download/v0.1.8/PlexSync-0.1.8.zip) | [All releases](https://github.com/yeahmyusernameis32characterslong/Stash-Plex-Sync/releases)
+[Download Plex Sync 0.2.0.2](https://github.com/yeahmyusernameis32characterslong/Stash-Plex-Sync/releases/download/v0.2.0.2/PlexSync-0.2.0.2.zip) | [All releases](https://github.com/yeahmyusernameis32characterslong/Stash-Plex-Sync/releases)
 
 Installation and configuration instructions are included in the release package.
 
