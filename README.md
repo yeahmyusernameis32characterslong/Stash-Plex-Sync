@@ -32,7 +32,7 @@ Supporting tools are bundled for Windows and Linux x86-64, with configuration op
 
 ## Download and installation
 
-**Current version: 0.2.0.2 (Development Release)**
+**Current version: 0.2.0.3 (Development Release)**
 
 ### Install through Stash (Recommended)
 
@@ -46,7 +46,7 @@ Refresh **Available Plugins** and install **Plex Sync**.
 
 ### Manual installation
 
-[Download Plex Sync 0.2.0.2](https://github.com/yeahmyusernameis32characterslong/Stash-Plex-Sync/releases/download/v0.2.0.2/PlexSync-0.2.0.2.zip) | [All releases](https://github.com/yeahmyusernameis32characterslong/Stash-Plex-Sync/releases)
+[Download Plex Sync 0.2.0.3](https://github.com/yeahmyusernameis32characterslong/Stash-Plex-Sync/releases/download/v0.2.0.3/PlexSync-0.2.0.3.zip) | [All releases](https://github.com/yeahmyusernameis32characterslong/Stash-Plex-Sync/releases)
 
 Installation and configuration instructions are included in the release package.
 
