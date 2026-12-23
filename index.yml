@@ -1,6 +1,6 @@
 - id: stash_plex_sync
   name: Plex Sync
   version: "0.2.1.1"
-  date: "2026-12-23 00:00:00"
+  date: "2026-12-23 21:59:05"
   path: https://github.com/yeahmyusernameis32characterslong/Stash-Plex-Sync/releases/download/v0.2.1.1/PlexSync-0.2.1.1.zip
   sha256: 2ade1b7b4ecc2d02cac5ce6535a5c325c6ad76305e07f27003d22998d33f673e
